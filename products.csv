@@ -1,0 +1,201 @@
+product_id,product_name,category,sub_category,cost,supplier
+1,Pulse Essential Audio 101,Electronics,Audio,179.68,Metro Electronics Wholesale
+2,Nexa Compact Computer Accessories 102,Electronics,Computer Accessories,104.16,Nexatek Distribution
+3,Pulse Compact Monitors 103,Electronics,Monitors,250.03,Nexatek Distribution
+4,Vertex Lite Charging 104,Electronics,Charging,31.39,VoltBridge Canada
+5,Vertex Plus Smart Home 105,Electronics,Smart Home,107.84,Nexatek Distribution
+6,Pulse Lite Webcams 106,Electronics,Webcams,74.70,Metro Electronics Wholesale
+7,NovaTech Essential Audio 107,Electronics,Audio,139.14,VoltBridge Canada
+8,Pulse Plus Computer Accessories 108,Electronics,Computer Accessories,53.29,Nexatek Distribution
+9,Orbit Max Monitors 109,Electronics,Monitors,91.74,Metro Electronics Wholesale
+10,Pulse Pro Charging 110,Electronics,Charging,64.59,Nexatek Distribution
+11,Vertex Premium Smart Home 111,Electronics,Smart Home,108.83,Pacific Digital Supply
+12,Vertex Classic Webcams 112,Electronics,Webcams,21.78,Metro Electronics Wholesale
+13,Orbit Lite Audio 113,Electronics,Audio,134.03,Nexatek Distribution
+14,Orbit Classic Computer Accessories 114,Electronics,Computer Accessories,37.92,Nexatek Distribution
+15,CoreLink Premium Monitors 115,Electronics,Monitors,316.52,Nexatek Distribution
+16,Orbit Premium Charging 116,Electronics,Charging,59.69,Nexatek Distribution
+17,NovaTech Max Smart Home 117,Electronics,Smart Home,155.22,VoltBridge Canada
+18,CoreLink Flex Webcams 118,Electronics,Webcams,33.29,Nexatek Distribution
+19,Vertex Essential Audio 119,Electronics,Audio,90.63,Nexatek Distribution
+20,EchoWave Max Computer Accessories 120,Electronics,Computer Accessories,108.03,VoltBridge Canada
+21,EchoWave Essential Monitors 121,Electronics,Monitors,154.67,Pacific Digital Supply
+22,EchoWave Plus Charging 122,Electronics,Charging,6.68,Nexatek Distribution
+23,Orbit Premium Smart Home 123,Electronics,Smart Home,52.80,Metro Electronics Wholesale
+24,CoreLink Pro Webcams 124,Electronics,Webcams,117.84,VoltBridge Canada
+25,Nexa Classic Audio 125,Electronics,Audio,26.04,Pacific Digital Supply
+26,Vertex Classic Computer Accessories 126,Electronics,Computer Accessories,11.04,VoltBridge Canada
+27,CoreLink Compact Monitors 127,Electronics,Monitors,214.33,Pacific Digital Supply
+28,CoreLink Classic Charging 128,Electronics,Charging,38.14,VoltBridge Canada
+29,Pulse Plus Smart Home 129,Electronics,Smart Home,125.05,VoltBridge Canada
+30,EchoWave Lite Webcams 130,Electronics,Webcams,98.17,VoltBridge Canada
+31,NovaTech Everyday Audio 131,Electronics,Audio,122.35,Nexatek Distribution
+32,Orbit Compact Computer Accessories 132,Electronics,Computer Accessories,58.27,Metro Electronics Wholesale
+33,NovaTech Premium Monitors 133,Electronics,Monitors,172.09,VoltBridge Canada
+34,Nexa Classic Charging 134,Electronics,Charging,13.50,Nexatek Distribution
+35,EchoWave Plus Smart Home 135,Electronics,Smart Home,36.11,VoltBridge Canada
+36,MapleLiving Flex Cookware 136,Home & Kitchen,Cookware,92.21,Harbour House Imports
+37,HomeNest Compact Bedding 137,Home & Kitchen,Bedding,71.19,Northern Living Wholesale
+38,Haven Lite Storage 138,Home & Kitchen,Storage,9.25,Northern Living Wholesale
+39,MapleLiving Classic Small Appliances 139,Home & Kitchen,Small Appliances,173.51,Northern Living Wholesale
+40,Haven Flex Lighting 140,Home & Kitchen,Lighting,16.03,Northern Living Wholesale
+41,HomeNest Premium Home Decor 141,Home & Kitchen,Home Decor,34.20,Harbour House Imports
+42,HomeNest Classic Cookware 142,Home & Kitchen,Cookware,18.30,Harbour House Imports
+43,Haven Compact Bedding 143,Home & Kitchen,Bedding,116.89,Northern Living Wholesale
+44,MapleLiving Premium Storage 144,Home & Kitchen,Storage,28.39,Cedar Goods Co.
+45,Haven Flex Small Appliances 145,Home & Kitchen,Small Appliances,109.78,Maple Home Supply
+46,Oak & Linen Plus Lighting 146,Home & Kitchen,Lighting,92.65,Northern Living Wholesale
+47,MapleLiving Lite Home Decor 147,Home & Kitchen,Home Decor,69.00,Maple Home Supply
+48,Oak & Linen Max Cookware 148,Home & Kitchen,Cookware,104.50,Northern Living Wholesale
+49,MapleLiving Plus Bedding 149,Home & Kitchen,Bedding,39.81,Harbour House Imports
+50,MapleLiving Compact Storage 150,Home & Kitchen,Storage,43.30,Northern Living Wholesale
+51,Haven Premium Small Appliances 151,Home & Kitchen,Small Appliances,94.09,Harbour House Imports
+52,KitchenCraft Flex Lighting 152,Home & Kitchen,Lighting,36.92,Harbour House Imports
+53,PureHome Essential Home Decor 153,Home & Kitchen,Home Decor,26.81,Maple Home Supply
+54,KitchenCraft Pro Cookware 154,Home & Kitchen,Cookware,14.18,Cedar Goods Co.
+55,KitchenCraft Premium Bedding 155,Home & Kitchen,Bedding,68.68,Cedar Goods Co.
+56,KitchenCraft Premium Storage 156,Home & Kitchen,Storage,34.97,Harbour House Imports
+57,MapleLiving Lite Small Appliances 157,Home & Kitchen,Small Appliances,76.75,Cedar Goods Co.
+58,PureHome Plus Lighting 158,Home & Kitchen,Lighting,45.04,Northern Living Wholesale
+59,HomeNest Everyday Home Decor 159,Home & Kitchen,Home Decor,77.38,Northern Living Wholesale
+60,MapleLiving Compact Cookware 160,Home & Kitchen,Cookware,22.78,Cedar Goods Co.
+61,MapleLiving Flex Bedding 161,Home & Kitchen,Bedding,84.63,Maple Home Supply
+62,MapleLiving Plus Storage 162,Home & Kitchen,Storage,40.10,Cedar Goods Co.
+63,KitchenCraft Pro Small Appliances 163,Home & Kitchen,Small Appliances,149.66,Maple Home Supply
+64,HomeNest Compact Lighting 164,Home & Kitchen,Lighting,31.04,Cedar Goods Co.
+65,Haven Essential Home Decor 165,Home & Kitchen,Home Decor,21.83,Cedar Goods Co.
+66,HomeNest Classic Cookware 166,Home & Kitchen,Cookware,72.34,Northern Living Wholesale
+67,Haven Lite Bedding 167,Home & Kitchen,Bedding,88.14,Harbour House Imports
+68,KitchenCraft Premium Storage 168,Home & Kitchen,Storage,62.54,Maple Home Supply
+69,MapleLiving Lite Small Appliances 169,Home & Kitchen,Small Appliances,155.85,Maple Home Supply
+70,PureHome Plus Lighting 170,Home & Kitchen,Lighting,85.39,Cedar Goods Co.
+71,PureHome Flex Home Decor 171,Home & Kitchen,Home Decor,39.56,Maple Home Supply
+72,KitchenCraft Plus Cookware 172,Home & Kitchen,Cookware,36.81,Northern Living Wholesale
+73,KitchenCraft Premium Bedding 173,Home & Kitchen,Bedding,78.63,Cedar Goods Co.
+74,MapleLiving Essential Storage 174,Home & Kitchen,Storage,8.12,Maple Home Supply
+75,KitchenCraft Premium Small Appliances 175,Home & Kitchen,Small Appliances,172.76,Cedar Goods Co.
+76,MetroDesk Max Office Chairs 176,Office,Office Chairs,146.57,ProDesk Supply
+77,TaskFlow Premium Desks 177,Office,Desks,303.78,ProDesk Supply
+78,DeskLine Everyday Stationery 178,Office,Stationery,7.02,Workplace Source Canada
+79,Focus Plus Printers 179,Office,Printers,124.36,Workplace Source Canada
+80,WorkPro Plus Organizers 180,Office,Organizers,47.23,OfficeLine Distribution
+81,DeskLine Everyday Desk Accessories 181,Office,Desk Accessories,30.74,ProDesk Supply
+82,WorkPro Lite Office Chairs 182,Office,Office Chairs,220.45,ProDesk Supply
+83,TaskFlow Essential Desks 183,Office,Desks,118.15,Metro Business Goods
+84,WorkPro Flex Stationery 184,Office,Stationery,10.66,Workplace Source Canada
+85,WorkPro Flex Printers 185,Office,Printers,119.22,Workplace Source Canada
+86,DeskLine Classic Organizers 186,Office,Organizers,11.70,ProDesk Supply
+87,WorkPro Lite Desk Accessories 187,Office,Desk Accessories,68.14,ProDesk Supply
+88,DeskLine Essential Office Chairs 188,Office,Office Chairs,88.52,OfficeLine Distribution
+89,Focus Lite Desks 189,Office,Desks,290.72,ProDesk Supply
+90,TaskFlow Max Stationery 190,Office,Stationery,23.55,Metro Business Goods
+91,NorthOffice Premium Printers 191,Office,Printers,145.62,OfficeLine Distribution
+92,TaskFlow Max Organizers 192,Office,Organizers,25.66,Metro Business Goods
+93,WorkPro Plus Desk Accessories 193,Office,Desk Accessories,26.77,OfficeLine Distribution
+94,Focus Pro Office Chairs 194,Office,Office Chairs,134.38,Metro Business Goods
+95,MetroDesk Plus Desks 195,Office,Desks,190.76,Metro Business Goods
+96,Focus Pro Stationery 196,Office,Stationery,24.43,OfficeLine Distribution
+97,WorkPro Max Printers 197,Office,Printers,248.72,ProDesk Supply
+98,DeskLine Classic Organizers 198,Office,Organizers,27.11,Workplace Source Canada
+99,TaskFlow Pro Desk Accessories 199,Office,Desk Accessories,63.68,Workplace Source Canada
+100,TaskFlow Essential Office Chairs 200,Office,Office Chairs,219.09,Metro Business Goods
+101,TaskFlow Everyday Desks 201,Office,Desks,255.23,ProDesk Supply
+102,NorthOffice Pro Stationery 202,Office,Stationery,2.64,Metro Business Goods
+103,Focus Essential Printers 203,Office,Printers,141.33,OfficeLine Distribution
+104,WorkPro Premium Organizers 204,Office,Organizers,25.05,OfficeLine Distribution
+105,DeskLine Compact Desk Accessories 205,Office,Desk Accessories,57.67,ProDesk Supply
+106,Focus Flex Office Chairs 206,Office,Office Chairs,180.20,OfficeLine Distribution
+107,Focus Lite Desks 207,Office,Desks,196.67,Workplace Source Canada
+108,WorkPro Plus Stationery 208,Office,Stationery,24.97,OfficeLine Distribution
+109,WorkPro Everyday Printers 209,Office,Printers,66.17,Metro Business Goods
+110,MetroDesk Flex Organizers 210,Office,Organizers,12.37,Metro Business Goods
+111,Cedar Everyday T-Shirts 211,Apparel,T-Shirts,11.73,Urban Stitch Supply
+112,Cedar Plus Hoodies 212,Apparel,Hoodies,21.20,TrueWear Distribution
+113,Motion Pro Jeans 213,Apparel,Jeans,44.83,TrueWear Distribution
+114,NorthThread Everyday Jackets 214,Apparel,Jackets,30.09,Urban Stitch Supply
+115,TrueFit Essential Shoes 215,Apparel,Shoes,57.64,Urban Stitch Supply
+116,NorthThread Compact Activewear 216,Apparel,Activewear,8.98,Northline Apparel Group
+117,Avenue Premium T-Shirts 217,Apparel,T-Shirts,14.51,Maple Textile Co.
+118,UrbanPeak Premium Hoodies 218,Apparel,Hoodies,15.17,TrueWear Distribution
+119,Cedar Plus Jeans 219,Apparel,Jeans,31.08,Maple Textile Co.
+120,Motion Compact Jackets 220,Apparel,Jackets,75.20,Urban Stitch Supply
+121,TrueFit Flex Shoes 221,Apparel,Shoes,23.47,Urban Stitch Supply
+122,Cedar Essential Activewear 222,Apparel,Activewear,31.24,Urban Stitch Supply
+123,TrueFit Essential T-Shirts 223,Apparel,T-Shirts,7.17,Northline Apparel Group
+124,Avenue Premium Hoodies 224,Apparel,Hoodies,26.26,Maple Textile Co.
+125,Avenue Plus Jeans 225,Apparel,Jeans,15.30,Urban Stitch Supply
+126,Cedar Pro Jackets 226,Apparel,Jackets,73.09,Northline Apparel Group
+127,Motion Everyday Shoes 227,Apparel,Shoes,42.69,Maple Textile Co.
+128,Avenue Plus Activewear 228,Apparel,Activewear,20.55,Northline Apparel Group
+129,UrbanPeak Premium T-Shirts 229,Apparel,T-Shirts,13.20,Northline Apparel Group
+130,Cedar Flex Hoodies 230,Apparel,Hoodies,12.56,Northline Apparel Group
+131,NorthThread Plus Jeans 231,Apparel,Jeans,33.32,Northline Apparel Group
+132,UrbanPeak Lite Jackets 232,Apparel,Jackets,58.87,Urban Stitch Supply
+133,Avenue Lite Shoes 233,Apparel,Shoes,69.01,TrueWear Distribution
+134,TrueFit Essential Activewear 234,Apparel,Activewear,21.83,TrueWear Distribution
+135,Motion Essential T-Shirts 235,Apparel,T-Shirts,9.75,Urban Stitch Supply
+136,UrbanPeak Pro Hoodies 236,Apparel,Hoodies,21.26,Northline Apparel Group
+137,Cedar Max Jeans 237,Apparel,Jeans,19.65,Urban Stitch Supply
+138,UrbanPeak Essential Jackets 238,Apparel,Jackets,43.29,TrueWear Distribution
+139,Cedar Premium Shoes 239,Apparel,Shoes,44.82,Maple Textile Co.
+140,Cedar Pro Activewear 240,Apparel,Activewear,23.22,Maple Textile Co.
+141,Avenue Classic T-Shirts 241,Apparel,T-Shirts,16.85,Urban Stitch Supply
+142,NorthThread Classic Hoodies 242,Apparel,Hoodies,23.94,Urban Stitch Supply
+143,UrbanPeak Essential Jeans 243,Apparel,Jeans,12.60,TrueWear Distribution
+144,Cedar Max Jackets 244,Apparel,Jackets,32.95,Urban Stitch Supply
+145,Motion Pro Shoes 245,Apparel,Shoes,22.39,Urban Stitch Supply
+146,Avenue Max Activewear 246,Apparel,Activewear,18.27,Northline Apparel Group
+147,NorthThread Everyday T-Shirts 247,Apparel,T-Shirts,11.55,Northline Apparel Group
+148,NorthThread Pro Hoodies 248,Apparel,Hoodies,33.45,Urban Stitch Supply
+149,Cedar Premium Jeans 249,Apparel,Jeans,44.64,TrueWear Distribution
+150,TrueFit Essential Jackets 250,Apparel,Jackets,52.25,Maple Textile Co.
+151,Endura Essential Fitness 251,Sports & Outdoors,Fitness,81.82,Summit Wholesale
+152,NorthRun Classic Camping 252,Sports & Outdoors,Camping,131.05,PeakGear Distribution
+153,NorthRun Compact Cycling 253,Sports & Outdoors,Cycling,93.34,Active North Supply
+154,TrailCore Classic Running 254,Sports & Outdoors,Running,37.41,Active North Supply
+155,Endura Max Outdoor Gear 255,Sports & Outdoors,Outdoor Gear,48.00,Active North Supply
+156,WildPath Compact Fitness 256,Sports & Outdoors,Fitness,89.45,TrailWorks Canada
+157,Summit Lite Camping 257,Sports & Outdoors,Camping,72.95,Active North Supply
+158,Summit Premium Cycling 258,Sports & Outdoors,Cycling,42.35,Summit Wholesale
+159,WildPath Compact Running 259,Sports & Outdoors,Running,54.36,PeakGear Distribution
+160,WildPath Max Outdoor Gear 260,Sports & Outdoors,Outdoor Gear,50.94,PeakGear Distribution
+161,Endura Max Fitness 261,Sports & Outdoors,Fitness,92.44,PeakGear Distribution
+162,PeakMotion Premium Camping 262,Sports & Outdoors,Camping,117.42,Active North Supply
+163,NorthRun Flex Cycling 263,Sports & Outdoors,Cycling,102.60,TrailWorks Canada
+164,WildPath Essential Running 264,Sports & Outdoors,Running,37.48,Active North Supply
+165,TrailCore Flex Outdoor Gear 265,Sports & Outdoors,Outdoor Gear,10.84,Summit Wholesale
+166,Summit Pro Fitness 266,Sports & Outdoors,Fitness,60.12,PeakGear Distribution
+167,PeakMotion Premium Camping 267,Sports & Outdoors,Camping,110.16,Active North Supply
+168,NorthRun Essential Cycling 268,Sports & Outdoors,Cycling,23.89,Active North Supply
+169,Endura Compact Running 269,Sports & Outdoors,Running,34.21,TrailWorks Canada
+170,Endura Plus Outdoor Gear 270,Sports & Outdoors,Outdoor Gear,83.38,TrailWorks Canada
+171,PeakMotion Premium Fitness 271,Sports & Outdoors,Fitness,33.16,PeakGear Distribution
+172,PeakMotion Flex Camping 272,Sports & Outdoors,Camping,95.40,TrailWorks Canada
+173,NorthRun Classic Cycling 273,Sports & Outdoors,Cycling,57.81,Active North Supply
+174,TrailCore Premium Running 274,Sports & Outdoors,Running,54.63,Summit Wholesale
+175,TrailCore Lite Outdoor Gear 275,Sports & Outdoors,Outdoor Gear,86.70,TrailWorks Canada
+176,Summit Flex Fitness 276,Sports & Outdoors,Fitness,75.98,Active North Supply
+177,Endura Everyday Camping 277,Sports & Outdoors,Camping,134.30,Active North Supply
+178,NorthRun Pro Cycling 278,Sports & Outdoors,Cycling,89.03,PeakGear Distribution
+179,Summit Max Running 279,Sports & Outdoors,Running,52.04,Summit Wholesale
+180,TrailCore Essential Outdoor Gear 280,Sports & Outdoors,Outdoor Gear,34.51,Summit Wholesale
+181,Bloom Compact Skincare 281,Beauty & Personal Care,Skincare,26.05,Nourish Distribution
+182,Bloom Lite Hair Care 282,Beauty & Personal Care,Hair Care,21.25,Luma Beauty Supply
+183,Nourish Max Grooming 283,Beauty & Personal Care,Grooming,8.03,Bloom Personal Care
+184,Mira Pro Fragrance 284,Beauty & Personal Care,Fragrance,50.10,PureCare Wholesale
+185,PureGlow Pro Bath & Body 285,Beauty & Personal Care,Bath & Body,9.80,Luma Beauty Supply
+186,Mira Flex Skincare 286,Beauty & Personal Care,Skincare,27.35,Bloom Personal Care
+187,Luma Max Hair Care 287,Beauty & Personal Care,Hair Care,24.21,Bloom Personal Care
+188,PureGlow Classic Grooming 288,Beauty & Personal Care,Grooming,12.55,Bloom Personal Care
+189,Velora Classic Fragrance 289,Beauty & Personal Care,Fragrance,30.14,Bloom Personal Care
+190,Nourish Flex Bath & Body 290,Beauty & Personal Care,Bath & Body,13.22,Luma Beauty Supply
+191,Bloom Pro Skincare 291,Beauty & Personal Care,Skincare,14.97,PureCare Wholesale
+192,Bloom Plus Hair Care 292,Beauty & Personal Care,Hair Care,5.28,Bloom Personal Care
+193,PureGlow Compact Grooming 293,Beauty & Personal Care,Grooming,5.65,Luma Beauty Supply
+194,Nourish Lite Fragrance 294,Beauty & Personal Care,Fragrance,26.44,Luma Beauty Supply
+195,Bloom Lite Bath & Body 295,Beauty & Personal Care,Bath & Body,13.42,Nourish Distribution
+196,Bloom Flex Skincare 296,Beauty & Personal Care,Skincare,11.38,Bloom Personal Care
+197,Velora Essential Hair Care 297,Beauty & Personal Care,Hair Care,23.17,Nourish Distribution
+198,Mira Pro Grooming 298,Beauty & Personal Care,Grooming,9.47,Bloom Personal Care
+199,Mira Lite Fragrance 299,Beauty & Personal Care,Fragrance,16.31,PureCare Wholesale
+200,Mira Essential Bath & Body 300,Beauty & Personal Care,Bath & Body,10.52,PureCare Wholesale

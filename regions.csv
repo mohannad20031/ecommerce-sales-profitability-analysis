@@ -1,0 +1,14 @@
+region_id,province,region
+1,Ontario,Central
+2,Quebec,Central
+3,British Columbia,West
+4,Alberta,West
+5,Manitoba,Prairies
+6,Saskatchewan,Prairies
+7,Nova Scotia,Atlantic
+8,New Brunswick,Atlantic
+9,Newfoundland and Labrador,Atlantic
+10,Prince Edward Island,Atlantic
+11,Yukon,North
+12,Northwest Territories,North
+13,Nunavut,North
